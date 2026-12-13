@@ -11,7 +11,7 @@ class Program
             "USA"
         );
 
-        Customer customer1 = new Customer("Liam Passey", address1);
+        Customer customer1 = new Customer("Liamm Passey", address1);
 
         Order order1 = new Order(customer1);
         order1.AddProduct(new Product("Keyboard", "K100", 30, 1));

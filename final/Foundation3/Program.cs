@@ -1,7 +1,4 @@
 using System;
-
-
-
 class Program
 {
     static void Main(string[] args)
@@ -33,7 +30,7 @@ class Program
             "December 15 2026",
             "6:00 PM",
             address1,
-            "Dr. Johnson",
+            "Bro. Godderidge",
             100
         );
 
@@ -48,7 +45,7 @@ class Program
 
         Event outdoorEvent = new OutdoorGathering(
             "Community Picnic",
-            "An outdoor community event",
+            "An outdoor event",
             "December 20 2026",
             "12:00 PM",
             address3,

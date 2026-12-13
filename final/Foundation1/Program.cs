@@ -7,7 +7,7 @@ class Program
         List<Video> videos = new List<Video>();
 
         Video video1 = new Video("How to Build a Robot", "Tech World", 600);
-        video1.AddComment(new Comment("Liam", "This was very helpful."));
+        video1.AddComment(new Comment("Liamm", "This was very helpful."));
         video1.AddComment(new Comment("James", "I learned a lot."));
         video1.AddComment(new Comment("Emma", "Great video."));
         videos.Add(video1);

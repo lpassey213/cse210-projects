@@ -36,6 +36,6 @@ class Event
 
     public virtual string GetShortDescription()
     {
-        return "Event: " + _title + "\nDate: " + _date;
+        return _title + "\nDate: " + _date;
     }
 }
